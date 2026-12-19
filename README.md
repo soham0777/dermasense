@@ -3,8 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Vishwakarma%20Awards-2026--27-0369A1?style=flat-square" alt="Vishwakarma Awards 2026-27">
-  <img src="https://img.shields.io/badge/Stage%202-design%20specification-B45309?style=flat-square" alt="Stage 2">
+  <img src="https://img.shields.io/badge/Hardware%20%26%20Firmware-Design%20Specification-0369A1?style=flat-square" alt="Design Specification">
   <img src="https://img.shields.io/badge/Health%20Tech-Remote%20Monitoring-047857?style=flat-square" alt="Health Tech">
   <img src="https://img.shields.io/badge/prototype-not%20yet%20built-F59E0B?style=flat-square" alt="Prototype not yet built">
   <img src="https://img.shields.io/badge/ESP32--C3-Bluetooth%20LE-1E293B?style=flat-square&logo=espressif&logoColor=white" alt="ESP32-C3">
@@ -14,12 +13,11 @@
 </p>
 
 <p align="center">
-  <b><a href="FINAL_SUBMISSION/Dermasense_VK26-IITI-HT-0050_Stage2.pdf">📑 Stage 2 deck (PDF)</a></b> ·
+  <a href="PROJECT_AUDIT.md">📋 Project audit</a> ·
   <a href="#-the-problem">Problem</a> ·
   <a href="#-how-it-works">How it works</a> ·
   <a href="#-what-we-have-built">What we built</a> ·
   <a href="#-verified-so-far">Verified</a> ·
-  <a href="#-roadmap">Roadmap</a> ·
   <a href="#-team">Team</a>
 </p>
 
@@ -195,7 +193,7 @@ gantt
 
 **Soham Prabhakar Kadu** · **Bhakti Ajay Kadam**
 
-Sanjivani University · Vishwakarma Awards 2026–27 · Application ID **VK26-IITI-HT-0050** · Health Tech: Emergency Response & Remote Monitoring
+Sanjivani University · Health Tech Student Research Prototype · Remote Wound Dressing Monitoring
 
 <details>
 <summary><b>📂 Repository map</b></summary>
@@ -267,6 +265,6 @@ The full list, with reading depth for every source, is in [`2_research/literatur
 ---
 
 <sub>
-Released under the <a href="LICENSE">MIT License</a> for the team's own work. The official Vishwakarma template and logos belong to Maker Bhavan Foundation and are not covered.
+Released under the <a href="LICENSE">MIT License</a> for the team's own work (see <a href="LICENSE_SCOPE.md">LICENSE_SCOPE.md</a> for scope exclusions).
 Student research prototype: <b>not a medical device</b>, not for use on patients.
 </sub>
